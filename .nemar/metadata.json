@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zachariah Reuben Cross": {
+      "orcid": "0000-0001-5775-2367"
+    },
+    "Andrew W Corcoran": {
+      "orcid": "0000-0002-0449-4883"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/4m5hr",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001806",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001806",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "IAF, Sleep and Memory (Cross et al., 2020)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "53.66 MB (86 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".html",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Resting-state EEG dataset examining individual alpha frequency (IAF) in relation to sleep and memory, originally shared by Cross and colleagues on the Open Science Framework and converted to BIDS format using MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "individual alpha frequency"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    }
+  ],
+  "source_hash": "5226283c2d3625795e013a966a760ff9bb10bbf7c46001fea8f96d25b9111168"
+}
