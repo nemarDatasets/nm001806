@@ -1,0 +1,25 @@
+{
+  "Name": "IAF, Sleep and Memory (Cross et al., 2020)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Zachariah Reuben Cross",
+    "Andrew W Corcoran"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.17605/osf.io/4m5hr",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
