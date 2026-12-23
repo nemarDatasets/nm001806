@@ -1,7 +1,7 @@
 {
   "Name": "IAF, Sleep and Memory (Cross et al., 2020)",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zachariah Reuben Cross",
@@ -9,17 +9,23 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.17605/osf.io/4m5hr",
-      "Version": "1"
+      "URL": "https://doi.org/10.17605/OSF.IO/4M5HR",
+      "DOI": "10.17605/OSF.IO/4M5HR",
+      "Version": "2026-10-29"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "MNE-BIDS"
+      "Name": "Upstream EEGLAB export",
+      "Description": "The authors published a 4-channel, 512 Hz EEGLAB export of the eyes-closed rest recordings; NEMAR copy renames the files to BIDS."
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "Ethics for this study was granted by the University of South Australia’s Human Research Ethics committee (I.D: 0000032556)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuropsychologia.2020.107660",
+    "https://osf.io/4m5hr/"
   ]
 }

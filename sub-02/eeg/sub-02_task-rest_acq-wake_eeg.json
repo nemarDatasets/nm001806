@@ -1,0 +1,13 @@
+{
+  "TaskName": "rest",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 93.6133,
+  "RecordingType": "continuous",
+  "EEGReference": "Contralateral mastoid (M1/M2), as named in each derivation",
+  "EEGChannelCount": 4,
+  "Manufacturer": "Compumedics",
+  "ManufacturersModelName": "Grael High-Definition PSG",
+  "TaskDescription": "Eyes-closed quiet resting state recorded before the learning task"
+}

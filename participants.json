@@ -1,1 +1,5 @@
-{"participant_id": {"Description": "Participant"}}
+{
+  "participant_id": {
+    "Description": "Subject label; the number is the subject number in the upstream file names"
+  }
+}
