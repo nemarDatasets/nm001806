@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Each of 22 participants completed a sleep and a wake session, with a 2-minute rest recording before the learning task. This is a derivative release of the authors' reduced export: 4 parieto-occipital channels at 512 Hz, converted to BIDS naming.",
+  "description": "Derivative dataset of eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. It contains 42 recordings of up to 2 minutes from 22 participants, each of whom completed a sleep and a wake session. The recordings are a reduced 4-channel parieto-occipital export at 512 Hz.",
+  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two counterbalanced sessions (sleep and wake). The authors' reduced export has 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. The paper describes a polysomnography set-up sampled at 1064 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,9 +25,7 @@
       "term": "individual alpha frequency"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep"
     },
     {
       "term": "memory consolidation"
@@ -74,6 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Original acquisition used a Compumedics Grael amplifier at 1064 Hz (DC to 143 Hz). The published export contains 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) downsampled to 512 Hz. Each participant had a 2-minute eyes-closed rest recording before learning in both the sleep and wake sessions, with session order counterbalanced.",
-  "source_hash": "b7933cac481bcef818593ed117a028f2776cb5a5407dfd02f6936fc1b7721b43"
+  "source_hash": "198b7c4ab93cf858fe9606b021371d2a6a3f91d7952271bd84986351f1345599"
 }
