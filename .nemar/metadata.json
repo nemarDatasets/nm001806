@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. The dataset includes 42 recordings of up to 2 minutes from 22 participants, collected in sleep and wake sessions one week apart. It is a derivative, reduced export of 4 parieto-occipital channels at 512 Hz, converted to BIDS from the authors' EEGLAB files.",
-  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two sessions (sleep and wake, counterbalanced, one week apart). The published export contains 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were cut by the authors and are marked with boundary events in the .set files.",
+  "description": "Eyes-closed resting-state EEG from 22 healthy adults, recorded to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Each participant completed a sleep and a wake session one week apart, with a 2-minute rest recording made before the learning task. This derivative is a reduced 4-channel parieto-occipital EEGLAB export at 512 Hz, converted to BIDS.",
+  "methods_description": "A 2-minute eyes-closed resting EEG recording was made before the learning task in each of two sessions (sleep and wake) one week apart, with session order counterbalanced. The published export contains four parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were cut out before publication and are marked by boundary events. ERPLAB continuous artifact detection (75 µV threshold) was run on most recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,12 +30,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+      "term": "memory consolidation"
     },
     {
-      "term": "emotional memory consolidation"
+      "term": "emotional memory"
     }
   ],
   "related_identifiers": [
@@ -77,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "69b066590812edec79cebffc5ebc2ad4e88b4774bfee3c82c6f939ece68b986c"
+  "source_hash": "e1a49935d702c6c3c10590ce0289b6d74033bd9e56e5d43b94ddf6d457398032"
 }
