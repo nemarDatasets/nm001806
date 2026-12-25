@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Derivative dataset of eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. It contains 42 recordings of up to 2 minutes from 22 participants, each of whom completed a sleep and a wake session. The recordings are a reduced 4-channel parieto-occipital export at 512 Hz.",
-  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two counterbalanced sessions (sleep and wake). The authors' reduced export has 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. The paper describes a polysomnography set-up sampled at 1064 Hz.",
+  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Twenty-two participants completed a sleep session and a wake session, each with a 2-minute rest recording before the learning task. This derivative release contains the authors' reduced 4-channel parieto-occipital export at 512 Hz.",
+  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two counterbalanced sessions (sleep and wake). The derivative contains 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz, distributed as EEGLAB .set/.fdt files. The original study used a polysomnography set-up sampled at 1064 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,9 @@
       "term": "individual alpha frequency"
     },
     {
-      "term": "sleep"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "memory consolidation"
@@ -73,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "198b7c4ab93cf858fe9606b021371d2a6a3f91d7952271bd84986351f1345599"
+  "source_hash": "f6bd6ba76051cfc7883ab0d1c7d7cd294b138d6d0f07c801bc3f5d662f9ca364"
 }
