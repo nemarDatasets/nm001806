@@ -1,3 +1,6 @@
+1.0.4	2026-12-25
+	- Corrected the README statement on session attendance; no data files changed.
+
 1.0.3	2026-12-25
 	- Documented the segments removed upstream (boundary events) and set RecordingType to discontinuous; no signal files changed.
 

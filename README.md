@@ -1,6 +1,6 @@
 # IAF, Sleep and Memory (Cross et al., 2020)
 
-Eyes-closed resting-state EEG recorded to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory with emotional and neutral pictures. Each participant attended a sleep session and a wake session; a 2-minute eyes-closed rest recording was made before the learning task.
+Eyes-closed resting-state EEG recorded to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory with emotional and neutral pictures. The design had a sleep session and a wake session one week apart (the paper reports that one participant did not return for the second); a 2-minute eyes-closed rest recording was made before the learning task.
 
 This is a derivative dataset: the authors published a reduced export, 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. The paper describes a polysomnography set-up with more electrodes, sampled at 1064 Hz; it does not separately state the amplifier or sampling rate of the rest recordings.
 
