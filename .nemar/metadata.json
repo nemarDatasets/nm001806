@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Twenty-two participants completed a sleep and a wake session, each with a 2-minute rest recording before the learning task. This derivative release contains four parieto-occipital channels at 512 Hz, exported from the authors' OSF record and renamed to BIDS.",
-  "methods_description": "Two-minute eyes-closed rest EEG was recorded before the learning task in counterbalanced sleep and wake sessions. The authors' reduced export keeps four parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were removed before publication and are marked by boundary events in the EEGLAB .set files.",
+  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. The dataset includes 42 recordings of up to 2 minutes from 22 participants, collected in sleep and wake sessions one week apart. It is a derivative, reduced export of 4 parieto-occipital channels at 512 Hz, converted to BIDS from the authors' EEGLAB files.",
+  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two sessions (sleep and wake, counterbalanced, one week apart). The published export contains 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were cut by the authors and are marked with boundary events in the .set files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1b18a1f18225020858a99733b16289b08dc361882da738ab3331f6f8553e1593"
+  "source_hash": "69b066590812edec79cebffc5ebc2ad4e88b4774bfee3c82c6f939ece68b986c"
 }
