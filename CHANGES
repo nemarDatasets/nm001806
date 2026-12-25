@@ -1,5 +1,8 @@
-1.0.1 2026-12-23
+1.0.2	2026-12-25
+	- Reformatted CHANGES with tab-delimited entries; no data files changed.
+
+1.0.1	2026-12-23
 	- Added ethics approval, scope and label key; declared derivative; renamed run-01/run-02 to acq-sleep/acq-wake; fixed EEGLAB header file names.
 
-1.0.0 2026-12-17
-  - Initial BIDS conversion.
+1.0.0	2026-12-17
+	- Initial BIDS conversion.
