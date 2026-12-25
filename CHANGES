@@ -1,3 +1,6 @@
+1.0.3	2026-12-25
+	- Documented the segments removed upstream (boundary events) and set RecordingType to discontinuous; no signal files changed.
+
 1.0.2	2026-12-25
 	- Reformatted CHANGES with tab-delimited entries; no data files changed.
 

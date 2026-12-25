@@ -11,12 +11,13 @@ This is a derivative dataset: the authors published a reduced export, 4 parieto-
 ## Files and labels
 - Each recording has 4 channels.
 - 22 participants, 42 recordings (EEGLAB `.set`/`.fdt`), at most 2 minutes each.
+- The recordings are discontinuous: segments were cut out before the authors published them. Each cut is marked by a `boundary` event inside the `.set` file (894 in total), whose duration gives the removed length; the removed time adds up to between 0.75 s and 85 s per recording. The remaining signal is joined together, so do not analyse across boundaries.
 - `acq-sleep`: recorded in the sleep-condition session (upstream `S` files). `acq-wake`: recorded in the wake-condition session (upstream `W` files). The order of the two sessions was counterbalanced.
 - Not available upstream: the wake recording of `sub-04` and the sleep recording of `sub-08`.
 - The paper's behavioural analysis has 21 participants; all 22 with a rest recording are kept here.
 
 ## Changes made to the upstream files
-`.fdt` signal files are byte-identical. In each `.set` header the signal-file name and file name were updated to the BIDS names, and the comment field (a local Windows path of the original export) was cleared. Event markers inside the `.set` files are as published; no events.tsv was written. The upstream `history` field records that ERPLAB continuous artifact detection was run.
+`.fdt` signal files are byte-identical. In each `.set` header the signal-file name and file name were updated to the BIDS names, and the comment field (a local Windows path of the original export) was cleared. Event markers inside the `.set` files are as published; no events.tsv was written. The upstream `history` field records that ERPLAB continuous artifact detection was run (75 µV threshold) for 41 of the 42 recordings.
 
 ## Not converted
 The behavioural, sleep-parameter and picture-norm tables and the analysis scripts remain in the source record. Sleep (polysomnography) recordings and the eyes-open rest recordings are not published.

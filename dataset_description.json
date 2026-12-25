@@ -20,7 +20,7 @@
       "Description": "The authors published a 4-channel, 512 Hz EEGLAB export of the eyes-closed rest recordings; NEMAR copy renames the files to BIDS."
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Ethics for this study was granted by the University of South Australia’s Human Research Ethics committee (I.D: 0000032556)."
   ],

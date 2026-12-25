@@ -4,7 +4,7 @@
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 110.2539,
-  "RecordingType": "continuous",
+  "RecordingType": "discontinuous",
   "EEGReference": "Contralateral mastoid (M1/M2), as named in each derivation",
   "EEGChannelCount": 4,
   "TaskDescription": "Eyes-closed quiet resting state recorded before the learning task"
