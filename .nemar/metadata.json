@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Twenty-two participants completed a sleep session and a wake session, each with a 2-minute rest recording before the learning task. This derivative release contains the authors' reduced 4-channel parieto-occipital export at 512 Hz.",
-  "methods_description": "A 2-minute eyes-closed rest EEG was recorded before the learning task in each of two counterbalanced sessions (sleep and wake). The derivative contains 4 parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz, distributed as EEGLAB .set/.fdt files. The original study used a polysomnography set-up sampled at 1064 Hz.",
+  "description": "Eyes-closed resting-state EEG used to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Twenty-two participants completed a sleep and a wake session, each with a 2-minute rest recording before the learning task. This derivative release contains four parieto-occipital channels at 512 Hz, exported from the authors' OSF record and renamed to BIDS.",
+  "methods_description": "Two-minute eyes-closed rest EEG was recorded before the learning task in counterbalanced sleep and wake sessions. The authors' reduced export keeps four parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were removed before publication and are marked by boundary events in the EEGLAB .set files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,10 +30,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "memory consolidation"
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     },
     {
-      "term": "emotional memory"
+      "term": "emotional memory consolidation"
     }
   ],
   "related_identifiers": [
@@ -75,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f6bd6ba76051cfc7883ab0d1c7d7cd294b138d6d0f07c801bc3f5d662f9ca364"
+  "source_hash": "1b18a1f18225020858a99733b16289b08dc361882da738ab3331f6f8553e1593"
 }
