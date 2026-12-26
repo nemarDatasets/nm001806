@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IAF, Sleep and Memory (Cross et al., 2020)",
-  "description": "Eyes-closed resting-state EEG from 22 healthy adults, recorded to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory for emotional and neutral pictures. Each participant completed a sleep and a wake session one week apart, with a 2-minute rest recording made before the learning task. This derivative is a reduced 4-channel parieto-occipital EEGLAB export at 512 Hz, converted to BIDS.",
-  "methods_description": "A 2-minute eyes-closed resting EEG recording was made before the learning task in each of two sessions (sleep and wake) one week apart, with session order counterbalanced. The published export contains four parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were cut out before publication and are marked by boundary events. ERPLAB continuous artifact detection (75 µV threshold) was run on most recordings.",
+  "description": "This derivative dataset provides eyes-closed resting-state EEG from 22 healthy adults, recorded to estimate individual alpha frequency (IAF) in a study of sleep and emotional declarative memory. Participants completed a sleep session and a wake session one week apart, with a 2-minute rest recording made before the learning task. The data are a reduced four-channel parieto-occipital export at 512 Hz, converted to BIDS from the authors' EEGLAB files.",
+  "methods_description": "Two-minute eyes-closed resting EEG was recorded before a learning task with emotional and neutral pictures, in sleep and wake sessions one week apart with counterbalanced order. The published export contains four parieto-occipital derivations (P3-M2, P4-M1, O1-M2, O2-M1) at 512 Hz. Segments were cut out by the authors before publication and are marked by boundary events in the EEGLAB files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,9 +19,6 @@
       "term": "EEG"
     },
     {
-      "term": "resting state"
-    },
-    {
       "term": "individual alpha frequency"
     },
     {
@@ -34,6 +31,9 @@
     },
     {
       "term": "emotional memory"
+    },
+    {
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -64,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "71.92 MB (128 files)"
+    "53.58 MB (85 files)"
   ],
   "formats": [
     ".fdt",
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e1a49935d702c6c3c10590ce0289b6d74033bd9e56e5d43b94ddf6d457398032"
+  "source_hash": "0b1ca1125ed2d3b7b233e595cb964fa93291c9abb09d485de45713fe5c91cb70"
 }
