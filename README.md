@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001806-blue)](https://doi.org/10.82901/nemar.nm001806)
+
 # IAF, Sleep and Memory (Cross et al., 2020)
 
 This derivative contains eyes-closed resting-state EEG from 22 healthy adults, recorded to estimate individual alpha frequency (IAF) in a study of sleep and declarative memory with emotional and neutral pictures. The design had a sleep session and a wake session one week apart (the paper reports that one participant did not return for the second). A 2-minute eyes-closed rest recording was made before the learning task.
